@@ -1,0 +1,41 @@
+body {
+  /* Cor de fundo: branco */
+  background-color: #210c35;
+}
+
+h1 {
+  /* Cor do texto: vermelho */
+  color: #fa0505; 
+  
+  /* Família da fonte: Arial, com fallback para sans-serif */
+  font-family: Arial, sans-serif; 
+  
+  /* Tamanho da fonte: 32 pixels */
+  font-size: 32px; 
+  
+  /* Margem inferior (espaço após o título): 20 pixels */
+  margin-bottom: 20px; 
+  
+  /* Alinhamento do texto: centralizado */
+  text-align: center; 
+}
+
+p {
+  /* Cor do texto: preto */
+  color: #fa0505; 
+  
+  /* Família da fonte: Arial, com fallback para sans-serif */
+  font-family: Arial, sans-serif; 
+  
+  /* Tamanho da fonte: 16 pixels */
+  font-size: 16px; 
+  
+  /* Altura da linha (espaçamento entre linhas): 1.5 vezes o tamanho da fonte */
+  line-height: 1.5; 
+  
+  /* Margem inferior (espaço após o parágrafo): 20 pixels */
+  margin-bottom: 20px; 
+  
+  /* Alinhamento do texto: justificado */
+  text-align: justify; 
+}
